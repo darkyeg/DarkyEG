@@ -47,7 +47,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/numbers-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
-  <img alt="1-day contribution streak, longest 59 days. 16,991 contributions since 2018; 294 active days in the last 12 months." src="assets/numbers-dark.svg" width="100%">
+  <img alt="No active streak, longest 59 days. 16,991 contributions since 2018; 294 active days in the last 12 months." src="assets/numbers-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -79,7 +79,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/waka-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/waka-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/waka-light.svg">
-  <img alt="3,846 hours of code tracked by WakaTime. Top languages: TypeScript, Go, Rust." src="assets/waka-dark.svg" width="100%">
+  <img alt="3,884 hours of code tracked by WakaTime. Top languages: TypeScript, Go, Rust." src="assets/waka-dark.svg" width="100%">
 </picture>
 
 <picture>
