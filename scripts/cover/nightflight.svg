@@ -17,12 +17,12 @@
   <path d="M18 69 55 32 36 58 42 45ZM-8 198 4 211 18 254ZM252 19 290 47 303 71 287 51ZM239 314 276 281 305 262Z"/>
   <path fill="#ff6448" d="M-9 147Q2 38 118 -5Q8 35 -9 147ZM332 173Q320 284 207 324Q315 283 332 173Z"/>
   </g>
-  <g class="glint"><g class="flare" fill="#ebd1a2">
-  <path d="M291 44 295 76 338 72 296 82 292 111 289 83 221 90 287 77Z"/>
-  <circle cx="292" cy="80" r="6" fill="#f6efde"/>
-  </g></g>
   <path fill="#ff6448" d="M5 150Q11 42 129 6Q18 44 5 150ZM317 180Q299 287 189 315Q294 283 317 180ZM21 234 3 221 27 239ZM104 13 125 3 118 9Z"/>
   <path fill="#f6efde" d="M183 7Q287 19 314 135Q283 24 183 7ZM25 238Q58 303 142 315Q63 306 25 238Z"/>
+  <g class="glint">
+    <path class="flare" fill="#ebd1a2" d="M291 44 295 76 314 76 296 82 292 114 289 84 248 87 287 77Z"/>
+    <circle cx="292" cy="80" r="5.5" fill="#f6efde"/>
+  </g>
 <g transform="translate(44 57) scale(.829)">
 <g transform="translate(0 0) scale(1)"><g fill="#f6efde"><path id="diamond" fill="#f63646" d="M140 1 154 27 140 51 126 27Z"/>
   <path id="crown" d="M140 65 161 44 224 33 169 53 140 80 111 53 56 33 119 44Z"/>
