@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Darky · Eclipse</title>
+<style>
+@media screen and (prefers-reduced-motion: no-preference) {
+  .penumbra { transform-origin:160px 160px; animation:ripple 22s linear infinite }
+  .glint { transform-origin:160px 160px; animation:ripple 32s linear infinite }
+  .flare { transform-origin:292px 80px; animation:glimmer 4.2s ease-in-out infinite }
+  @keyframes ripple { to { transform:rotate(360deg) } }
+  @keyframes glimmer { 0%,100%{ opacity:.8; transform:scale(.8) } 55% { opacity:1; transform:scale(1) } }
+}
+</style>
+<g transform="translate(512 512) scale(2.84) translate(-160 -160)">
+<circle cx="160" cy="160" r="157" fill="#f63646"/>
+<circle cx="160" cy="160" r="150" fill="#0c0b12"/>
+<g class="penumbra" fill="#f63646">
+  <path d="M-2 158Q-6 46 102 10L74 24Q112 4 154 0Q28 18 3 161ZM181 2Q269 5 313 102L302 87Q317 117 323 156Q302 24 181 2ZM323 167Q317 253 241 301L255 285Q204 321 151 322Q297 301 323 167ZM142 321Q32 313 1 205L16 233Q43 295 142 321Z"/>
+  <path d="M18 69 55 32 36 58 42 45ZM-8 198 4 211 18 254ZM252 19 290 47 303 71 287 51ZM239 314 276 281 305 262Z"/>
+  <path fill="#ff6448" d="M-9 147Q2 38 118 -5Q8 35 -9 147ZM332 173Q320 284 207 324Q315 283 332 173Z"/>
+  </g>
+  <g class="glint"><g class="flare" fill="#ebd1a2">
+  <path d="M291 44 295 76 338 72 296 82 292 111 289 83 221 90 287 77Z"/>
+  <circle cx="292" cy="80" r="6" fill="#f6efde"/>
+  </g></g>
+  <path fill="#ff6448" d="M5 150Q11 42 129 6Q18 44 5 150ZM317 180Q299 287 189 315Q294 283 317 180ZM21 234 3 221 27 239ZM104 13 125 3 118 9Z"/>
+  <path fill="#f6efde" d="M183 7Q287 19 314 135Q283 24 183 7ZM25 238Q58 303 142 315Q63 306 25 238Z"/>
+<g transform="translate(44 57) scale(.829)">
+<g transform="translate(0 0) scale(1)"><g fill="#f6efde"><path id="diamond" fill="#f63646" d="M140 1 154 27 140 51 126 27Z"/>
+  <path id="crown" d="M140 65 161 44 224 33 169 53 140 80 111 53 56 33 119 44Z"/>
+  <path id="mantle" d="M3 31Q60 59 111 63L140 90 169 63Q220 59 277 31L246 70 188 78 231 77 162 121 140 178 118 121 49 77 92 78 34 70Z"/>
+  <path id="left" d="M17 76 99 119 111 148 57 107 134 189 122 213 55 139 86 160Z"/>
+  <path id="right" d="M263 76 181 119 169 148 223 107 146 189 158 213 188 180 251 216 199 168 225 139 204 153Z"/>
+  <path id="tail" d="M32 128 117 224 140 199 163 224 199 192 140 262 96 218Z"/></g></g>
+</g>
+</g>
+</svg>

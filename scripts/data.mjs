@@ -5,11 +5,6 @@ export const LOGIN = process.env.PROFILE_LOGIN ?? "darkyeg";
 // Public WakaTime share id (the profile is already public).
 const WAKA_ID = process.env.WAKATIME_ID ?? "8f9fbc0a-97f0-4c26-9794-c5b2c7cf0555";
 
-// Featured cards only render PUBLIC repositories, so a private repo can never
-// appear even if it is added here by mistake. "owner/name" entries are repos
-// outside the personal account (an organisation's).
-export const FEATURED = ["spinup", "echobridge", "kozan-rs/kozan", "dotfiles"];
-
 const DAY = 86_400_000;
 const isoDay = (d) => d.toISOString().slice(0, 10);
 const addDays = (d, n) => new Date(d.getTime() + n * DAY);
@@ -86,8 +81,6 @@ export async function fetchGitHub() {
   }
   const dates = [...counts.keys()].sort();
 
-  const projects = await featuredProjects(profile.user.repositories.nodes);
-
   return {
     today,
     since: Math.min(...years),
@@ -99,31 +92,9 @@ export async function fetchGitHub() {
     ...recentWindow(counts, dates, today),
     busiest: busiest(dates, counts),
     bestMonth: bestMonth(dates, counts),
-    projects,
     yearly: years.slice().sort().map((y) => ({ year: y, count: history[`y${y}`].contributionCalendar.totalContributions })),
     openSource: await openSource(),
   };
-}
-
-const REPO_FIELDS = "name description stargazerCount pushedAt isPrivate primaryLanguage { name color }";
-
-async function featuredProjects(ownRepos) {
-  const foreign = FEATURED.filter((slug) => slug.includes("/"));
-  const data = foreign.length
-    ? await graphql(`{ ${foreign.map((slug, i) => {
-        const [owner, name] = slug.split("/");
-        return `r${i}: repository(owner: "${owner}", name: "${name}") { ${REPO_FIELDS} }`;
-      }).join("\n")} }`)
-    : {};
-  return FEATURED.flatMap((slug) => {
-    const i = foreign.indexOf(slug);
-    const repo = i >= 0 ? data[`r${i}`] : ownRepos.find((r) => r.name === slug);
-    if (!repo || repo.isPrivate) {
-      console.warn(`skipping featured repo "${slug}": not found or not public`);
-      return [];
-    }
-    return [{ ...repo, owner: i >= 0 ? slug.split("/")[0] : LOGIN }];
-  });
 }
 
 /**
