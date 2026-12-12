@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
+import { lettering } from "../type/lettering.mjs";
 import { frame } from "../tools/frame.mjs";
 
 const path = (name) => new URL(name, import.meta.url);
@@ -45,4 +46,6 @@ for (const [name, view] of Object.entries(layout)) {
   ].join("\n");
   write(name, frame(...view.size, body, "Darky · Youssef Khalil"));
 }
-write("assets/oroo", frame(1600, 384, shapes("oroo.svg"), "Oroo · Programming language"));
+const type = lettering();
+const subtitle = type.line("Programming language", 56, 310, 55, 435, "italic", "#0c0b12");
+write("assets/oroo", frame(1600, 384, type.definitions() + shapes("oroo.svg") + subtitle, "Oroo · Programming language"));
