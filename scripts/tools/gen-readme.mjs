@@ -105,10 +105,8 @@ export function renderProfile({ github, waka }, previous = "") {
     `${number.format(merged)} PRs merged in other projects.`,
     reading ? `${number.format(reading.hours)} hours on WakaTime. ${reading.languages}` : "",
   ].filter(Boolean).join(" ");
-  const readme = `<a href="https://darky.dev"><picture>
-  <source media="(max-width: 640px)" srcset="./cover-mobile.svg">
-  <img src="./cover.svg" width="100%" alt="Darky · Youssef Khalil · Portfolio">
-</picture></a>
+  // A line starting with <source> opens a separate HTML block in GitHub Markdown.
+  const readme = `<a href="https://darky.dev"><picture><source media="(max-width: 640px)" srcset="./cover-mobile.svg"><img src="./cover.svg" width="100%" alt="Darky · Youssef Khalil · Portfolio"></picture></a>
 
 <a href="https://github.com/oroo-lang"><img src="./assets/oroo.svg" width="100%" alt="Oroo · Programming language in design"></a>
 

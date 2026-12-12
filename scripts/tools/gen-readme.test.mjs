@@ -54,6 +54,7 @@ test("the visible profile is linked artwork, including the three live totals", (
   const { readme, chart } = renderProfile({ github, waka: { total: 54000, languages: [] } });
   assert.equal(readme.replace(/<[^>]+>/g, "").trim(), "");
   assert.match(readme, /href="https:\/\/github.com\/oroo-lang"/);
+  assert.match(readme.split("\n")[0], /<a href="https:\/\/darky\.dev"><picture><source .*cover-mobile\.svg"><img .*cover\.svg".*<\/picture><\/a>/);
   assert.match(readme, /alt="364 contributions/);
   assert.doesNotMatch(readme, /yumeko|echobridge|kozan|dotfiles|spinup/i);
   for (const value of [364, 27, 15]) assert.ok(chart.includes(">" + value + "</text>"));

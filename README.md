@@ -1,7 +1,4 @@
-<a href="https://darky.dev"><picture>
-  <source media="(max-width: 640px)" srcset="./cover-mobile.svg">
-  <img src="./cover.svg" width="100%" alt="Darky · Youssef Khalil · Portfolio">
-</picture></a>
+<a href="https://darky.dev"><picture><source media="(max-width: 640px)" srcset="./cover-mobile.svg"><img src="./cover.svg" width="100%" alt="Darky · Youssef Khalil · Portfolio"></picture></a>
 
 <a href="https://github.com/oroo-lang"><img src="./assets/oroo.svg" width="100%" alt="Oroo · Programming language in design"></a>
 
