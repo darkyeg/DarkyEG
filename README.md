@@ -5,6 +5,6 @@
 
 <a href="https://github.com/oroo-lang"><img src="./assets/oroo.svg" width="100%" alt="Oroo · Programming language in design"></a>
 
-<img src="./assets/skyline.svg" width="100%" alt="13,739 contributions · Dec 13, 2025 – Dec 11, 2026 One tower per week. Red marks the busiest. 11 PRs merged in other projects. 4,007 hours on WakaTime. TypeScript, Go, Rust">
+<img src="./assets/skyline.svg" width="100%" alt="13,741 contributions · Dec 14, 2025 – Dec 12, 2026 One tower per week. Red marks the busiest. 11 PRs merged in other projects. 4,029 hours on WakaTime. TypeScript, Go, Rust">
 
-<!-- waka 4007 TypeScript, Go, Rust -->
+<!-- waka 4029 TypeScript, Go, Rust -->
